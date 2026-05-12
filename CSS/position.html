@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<head>
+    <style>
+        body {
+            height: 2000px; /* needed for scroll (for sticky) */
+            font-size: 20px;
+            padding-top: 50px;
+            text-align: center;
+            background-color: #f2f2f2;
+        }
+
+        .container {
+            position: relative;
+            height: 400px;
+            border: 2px dashed black;
+            margin-bottom: 50px;
+        }
+
+        .box {
+            width: 100px;
+            height: 100px;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* Different positions */
+
+        .box1 {
+            background: red;
+            position: static; /* default */
+        }
+
+        .box2 {
+            background: blue;
+            position: relative;
+            left: 50px;
+            top: 20px;
+        }
+
+        .box3 {
+            background: green;
+            position: absolute;
+            top: 50px;
+            right: 50px;
+        }
+
+        .box4 {
+            background: orange;
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+        }
+
+        .box5 {
+            background: purple;
+            position: sticky;
+            top: 0;
+        }
+    </style>
+</head>
+
+<body>
+
+<h2>CSS Positions Demo</h2>
+
+<div class="container">
+    <div class="box box1">Static</div>
+    <div class="box box2">Relative</div>
+    <div class="box box3">Absolute</div>
+    <div class="box box5">Sticky</div>
+</div>
+
+<div class="box box4">Fixed</div>
+
+</body>
+</html>

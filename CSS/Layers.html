@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<head>
+    <style>
+        h2{
+            text-align: center;
+        }
+        body{
+            background-color: #f2f2f2;
+        }
+        .layer{
+            font-size: 100px;
+        }
+        .layer0{
+            color: green;
+            position: absolute;
+            top: 280px;
+            left: 50px;
+        }
+        .layer1{
+            color: red;
+            position: absolute; 
+            top: 300px; 
+            left: 100px;
+            z-index : 1; 
+        }
+        .layer2{
+            color: blue;
+            position: absolute; 
+            top: 320px; 
+            left: 150px; 
+        }
+    </style>
+</head>
+<body>
+    <h2>LAYERS</h2>
+    <div class="layer layer0">LAYER 0</div>
+    <div class="layer layer1">LAYER 1</div>
+    <div class="layer layer2">LAYER 2</div>
+</body>

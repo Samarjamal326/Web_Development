@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="UTF-8">
+    
+    <style>
+        body{
+            font-size: 18px;
+            background-color: #f2f2f2;
+        }
+        .container{
+            width: 500px;
+            height: 500px;
+            background-color: lightslategray;
+            margin: auto;
+            margin-top: 100px;
+            border-radius: 15px; 
+        }
+        h2{
+            text-align: center;
+        }
+        input {
+            margin: 10px;
+            padding: 5px;
+        }
+
+        button {
+            margin: 5px;
+            padding: 5px 10px;
+        }
+    </style>
+    <script>
+        function calc(op){
+
+            let a = parseFloat(document.getElementById("n1").value);
+            let b = parseFloat(document.getElementById("n2").value);
+            let result;
+
+            if(op == '+') result = a + b;
+            if(op == '-') result = a - b;
+            if(op == '*') result = a * b;
+            if(op == '/') result = a / b;
+
+            document.getElementById("res").innerHTML = result;
+        }
+
+    </script>
+</head>
+<body>
+
+    <div class="container">
+        <h2>calculator</h2>
+        <input type="number" id="n1"><br>
+        <input type="number" id="n2"><br>
+
+        <button onclick="calc('+')">+</button><br>
+        <button onclick="calc('-')">-</button><br>
+        <button onclick="calc('*')">/</button><br>
+        <button onclick="calc('/')">*</button>
+
+        <h3> result : <span id = "res"></span></h3>
+    </div>
+</body>
